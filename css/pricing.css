@@ -390,6 +390,70 @@ body.pricing-page {
 .matrix-criteria { color: #1A1714; font-weight: 600; font-size: 0.85rem; }
 .matrix-note { font-size: 0.78rem; color: #9A9390; display: block; margin-top: 3px; }
 
+/* ===== COMPETITIVE COMPARISON ===== */
+.competitive-section {
+  padding-top: 3rem;
+}
+
+.competitive-table-wrapper {
+  overflow-x: auto;
+  border-radius: 8px;
+  border: 1px solid rgba(26, 23, 20, 0.08);
+  background: #FFF;
+  margin-bottom: 1.5rem;
+}
+
+.competitive-table {
+  width: 100%;
+  border-collapse: collapse;
+  font-size: 0.88rem;
+}
+
+.competitive-table th,
+.competitive-table td {
+  padding: 1.2rem 1.4rem;
+  text-align: center;
+  border-bottom: 1px solid rgba(26, 23, 20, 0.05);
+  vertical-align: middle;
+}
+
+.competitive-table th {
+  font-family: 'Instrument Serif', Georgia, serif;
+  font-size: 1.1rem;
+  color: #1A1714;
+  font-weight: 400;
+  background: rgba(245, 242, 237, 0.5);
+}
+
+.competitive-table th:first-child {
+  background: transparent;
+}
+
+.competitive-table td:first-child {
+  text-align: left;
+  background: rgba(245, 242, 237, 0.3);
+  font-weight: 600;
+  color: #1A1714;
+  font-size: 0.85rem;
+  white-space: nowrap;
+}
+
+.comp-highlight {
+  color: #C41E3A;
+  font-weight: 700;
+}
+
+@media screen and (max-width: 768px) {
+  .competitive-table th,
+  .competitive-table td {
+    padding: 0.7rem 0.6rem;
+    font-size: 0.78rem;
+  }
+  .competitive-table th {
+    font-size: 0.95rem;
+  }
+}
+
 /* ===== SCOPE ===== */
 .scope-content { max-width: 680px; margin: 0 auto; }
 .scope-content > p { font-size: 0.95rem; line-height: 1.75; color: #6B6560; margin-bottom: 1.5rem; }

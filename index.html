@@ -26,7 +26,11 @@
             <div class="hero-glass-card">
                 <h1 class="brand-logo">Cherry Street<span class="brand-labs">Labs</span></h1>
                 <p class="hero-tagline">Concept to deployed. Owned by you.</p>
-                <a href="#build-mvp" class="btn-text scroll-down">Get a prototype in 24 hours ↓</a>
+                <p class="hero-positioning">A studio run by a Senior Product Engineer (10+ years shipping real products at startups) who uses AI to move 3–5x faster. No agency overhead. No junior devs. No hourly billing. Just fixed-price sprints, full IP ownership, and a 24-hour prototype to prove it works — before you commit a dime.</p>
+                <div class="hero-ctas">
+                    <a href="#build-mvp" class="btn-text scroll-down">Get a prototype in 24 hours ↓</a>
+                    <a href="https://calendly.com/ciao-cherrystreetlabs/30min" target="_blank" rel="noopener" class="btn-text">Book a free 15-min call</a>
+                </div>
             </div>
         </div>
     </section>
@@ -36,13 +40,23 @@
         <div class="build-section-inner">
             <span class="section-label">Get Started</span>
             <h2 class="section-headline build-headline">Get a prototype in 24 hours<sup>*</sup></h2>
-            <p class="section-body build-body">Tell us what you want to build, and we'll deliver a working prototype within a day. It's proof that your idea works and helps figure out what's next.</p>
+            <p class="section-body build-body">Describe your idea in 60 seconds → we ship a working, deployed prototype in 24 hours. It's proof your concept works and a smart way to validate before committing to a full build. If you move forward with a Sprint, the prototype cost is applied.</p>
             <p class="build-disclaimer">*Pending scope complexity. We'll confirm timeline and scope within 2 hours of your submission.</p>
 
             <form class="build-form" id="proto-form" novalidate>
                 <div class="form-field">
                     <label for="mvp-prompt">What do you want to build?</label>
                     <textarea id="mvp-prompt" name="prompt" rows="4" placeholder="Describe your product idea, features, and goals..." required></textarea>
+                </div>
+                <div class="form-field">
+                    <label for="mvp-budget">Budget range</label>
+                    <select id="mvp-budget" name="budget" required>
+                        <option value="">Select a range…</option>
+                        <option value="5k">$5,000 — Sprint (2-week prototype)</option>
+                        <option value="12k-18k">$12,000–$18,000 — Build (full MVP)</option>
+                        <option value="6k-mo">$6,000/mo — Subscription (ongoing)</option>
+                        <option value="not-sure">Not sure yet — let's talk</option>
+                    </select>
                 </div>
                 <div class="form-field">
                     <label for="mvp-email">Your email so we can follow up</label>
@@ -223,6 +237,7 @@
 
             var email = emailInput.value.trim();
             var prompt = promptInput.value.trim();
+            var budget = document.getElementById('mvp-budget').value;
             status.textContent = '';
 
             if (!email) {
@@ -240,6 +255,11 @@
                 promptInput.focus();
                 return;
             }
+            if (!budget) {
+                setStatus('Please select a budget range.', 'error');
+                document.getElementById('mvp-budget').focus();
+                return;
+            }
 
             enterLoadingState();
 
@@ -248,7 +268,7 @@
                 method: 'POST',
                 mode: 'no-cors',
                 headers: { 'Content-Type': 'text/plain;charset=utf-8' },
-                body: JSON.stringify({ email: email, prompt: prompt })
+                body: JSON.stringify({ email: email, prompt: prompt, budget: budget })
             }).catch(function() { /* no-cors: success is assumed on resolve or reject */ });
 
             Promise.all([request, minDelay]).then(enterSuccessState);
