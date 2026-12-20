@@ -1,8 +1,13 @@
 <?xml version="1.0" encoding="UTF-8"?>
 <urlset xmlns="http://www.sitemaps.org/schemas/sitemap/0.9">
-  <url>
-    <loc>https://cherrystreetlabs.com/</loc>
-    <changefreq>monthly</changefreq>
-    <priority>1.0</priority>
-  </url>
+  <url><loc>https://www.cherrystreetlabs.com/brief.html</loc></url>
+  <url><loc>https://www.cherrystreetlabs.com/contractors.html</loc></url>
+  <url><loc>https://www.cherrystreetlabs.com/daylight.html</loc></url>
+  <url><loc>https://www.cherrystreetlabs.com/</loc></url>
+  <url><loc>https://www.cherrystreetlabs.com/partners.html</loc></url>
+  <url><loc>https://www.cherrystreetlabs.com/pricing.html</loc></url>
+  <url><loc>https://www.cherrystreetlabs.com/privacy.html</loc></url>
+  <url><loc>https://www.cherrystreetlabs.com/romulus.html</loc></url>
+  <url><loc>https://www.cherrystreetlabs.com/tavola.html</loc></url>
+  <url><loc>https://www.cherrystreetlabs.com/vesuvius.html</loc></url>
 </urlset>
