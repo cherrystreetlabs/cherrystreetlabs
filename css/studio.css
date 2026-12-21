@@ -212,10 +212,10 @@ header.mast nav a,.studio header.mast nav a{font-size:14px}
 .print.bay,.work10 a>.bay{background-position:100% 0}
 .print.dining,.work10 a>.dining{background-position:0 100%}
 .print.solar,.work10 a>.solar{background-position:100% 100%}
-.services10 .print,.origin .shop{background-image:url(../assets/csl/atelier.webp)}
-.services10 .print{width:77%;margin:0 auto 32px;aspect-ratio:768/480;background-size:200% 213.3333%}
-.services10 .build{background-size:200% 227.56%;background-position:100% 0}
-.services10 .balance{background-position:0 100%;background-size:200% 190%}
+.origin .shop{background-image:url(../assets/csl/atelier.webp)}
+.services10 .print{width:77%;margin:0 auto 32px;aspect-ratio:3/2;background-image:url(../assets/csl/services.webp);background-size:200% 200%}
+.services10 .build{background-position:100% 0}
+.services10 .balance{background-position:0 100%}
 .origin .shop{width:94%;max-width:430px;aspect-ratio:460/578;background-size:333.913% 177.163%;background-position:83% 100%;margin:auto}
 .work10 a>span:not(.print){font-size:16px;line-height:1.5}
 .work10{gap:72px 7%}
@@ -279,4 +279,29 @@ header.mast nav a,.studio header.mast nav a{font-size:14px}
 @media(max-width:540px){
  .edition .choices:not([hidden])+.moments{min-height:8.25em}
  .edition .table img{width:100%}
+}
+
+
+/* Desk illustrations share the same reveal and print treatment as the work. */
+.services10 .service-tool{width:min(83%,232px);margin:0 auto 26px;background-image:url(../assets/csl/desk.webp)}
+.service-tool.notebook{background-position:100% 0}
+.service-tool.laptop{background-position:0 100%}
+.services10 article{display:flex;align-items:center;flex-direction:column}
+.services10 .turn{color:var(--red);margin-top:auto;padding-top:14px}
+.services10 p{margin-bottom:8px}
+#business{scroll-margin-top:60px}
+#services{padding-bottom:30px}
+.paths{max-width:740px}
+.paths h2{margin:0 auto clamp(36px,5vw,62px)}
+.paths summary{display:flex;align-items:center;justify-content:space-between;gap:18px;text-align:left;cursor:pointer;color:var(--ink);font-family:var(--serif);font-size:clamp(23px,2.2vw,30px);line-height:1.18;padding:22px 0}
+.paths details{border-top:1px solid var(--line)}
+.paths details:last-of-type{border-bottom:1px solid var(--line)}
+.paths summary::-webkit-details-marker{display:none}
+.paths summary:after{content:'+';color:var(--red);font:400 23px var(--sans)}
+.paths details[open] summary:after{content:'−'}
+.paths details p{margin:0 0 25px;max-width:64ch;text-align:left;font-size:16px}
+.paths summary:hover{color:var(--red)}
+@media(max-width:780px){
+ .services10 .service-tool{width:min(65%,198px);margin-bottom:18px}
+ .services10 .turn{padding-top:0}
 }
